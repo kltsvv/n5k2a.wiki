@@ -12,3 +12,4 @@ Tiimisisene tööjaotus:
 
 * Martin - Alamlehed TempleOS, Homepage, ja ka HolyC (algselt mitte plaanitud)
 * Elerin - Alamleht Terry A. Davis, Wiki
+* Kaia - Tegeles alguses rühmatöö korraldusega
