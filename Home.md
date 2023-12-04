@@ -1,4 +1,4 @@
-# n5k2a wikipage
+# nök2a wikipage
 
 Meie veebileht tutvustab operatsioonisüsteemi nimega TempleOS ja tema arendajat Terry A. Davist.
 
